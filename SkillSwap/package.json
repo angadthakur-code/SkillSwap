@@ -1,0 +1,10 @@
+{
+  "name": "skillswap",
+  "version": "1.0.0",
+  "description": "Peer skill exchange and time-credit platform (static web app, localStorage)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node tests/logic.test.js"
+  }
+}
